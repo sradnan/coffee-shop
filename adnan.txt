@@ -1,0 +1,34 @@
+<div style="text-align:center;margin-top: 40px;><img style="width: 12%;" src="p3.png"></Div>
+
+<div style="text-align:center;margin-top: 40px;">
+
+<a style="padding-right: 40px;" href="file:///C:/Users/User/Desktop/pic/home.html">Home</a>
+<a style="padding-right: 40px;" href="#">About</a>
+<a style="padding-right: 40px;" href="#">Serives</a>
+</div>
+
+<img "src=p3.png">
+<h1 style="font-size:50px;text-align:center;color:blue;"> Welcome to Coffee Shop</h1>
+<p style ="font-size:20px;text-align:center;line-height:30px;margin-bottom: 50px;"> We believe that simple nature food testes best.<br>
+Our Coffee is lovingly handmake in small batchs heart <br> using only simple and fresh local ingredient of advanture and discovery.</p>
+<div style="text-align:center;"><a  style="font-size:30px;background-color: black;padding: 5px 25px 5px 25px; color: white;" href="https://krave.com.bd/product-tag/hot-coffee/"> Hot Coffee List </a></Div>
+<hr>
+<h1 style="font-size:50px;text-align:center;"> Our Core Flavour</h1>
+<img  src="p3.jpeg">
+<img style="width: 33%;" src="p2.jpeg">
+<img style="width: 31%;" src="images.jpeg">
+
+<h2 style="text-align:center;"> Our Services</h2>
+
+<div style="text-align:center;"><video src="v1.mp4" controls /></div>
+
+<hr>
+
+<p style="font-size:15px;text-align:center;"> Top Floor, AL Adnan Mansion, 2780/B Mondir Rd, Kendua <br>+8801812295539 </p>
+
+<p style="font-size:30px;text-align:center;"><b>Reservations</b> <br>
+
+Open: 12:30 pm – 12:00 am</p>
+
+
+
